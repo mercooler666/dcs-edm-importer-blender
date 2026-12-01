@@ -23,7 +23,7 @@ Ideal for DCS modders, livery and cockpit artists, 3D artists and anyone who wan
 
 ## Requirements
 
-- Blender **4.2** or newer
+- Blender **3.3** or newer. Tested on all versions from 3.3 to the latest release
 - A `.edm` model file from DCS World (e.g. from your DCS installation's `Bazar` / `Mods` folders or your own exports)
 
 ## Installation
