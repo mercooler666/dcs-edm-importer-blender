@@ -1,0 +1,16 @@
+# Python / Blender
+__pycache__/
+*.py[cod]
+*.zip
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+
+# Local models and test output (large, proprietary DCS assets)
+*.edm
+*.EDM
+*.obj
+*.rar
