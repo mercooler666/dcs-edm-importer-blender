@@ -1,7 +1,7 @@
 
 bl_info = {
     "name": "DCS World EDM Importer",
-    "author": "mercooler666",
+    "author": "Aldo_Claude_Apache",
     "version": (1, 7, 0),
     "blender": (4, 2, 0),
     "location": "File > Import > DCS World (.edm)",
@@ -20,7 +20,7 @@ from . import edm_materials
 
 FRAME_SCALE = 100
 USE_EDM_MATERIALS = [False]  # set per import by the operator
-CREDIT = "created by mercooler666"
+CREDIT = "created by Aldo_Claude_Apache"
 # EDM (x, y, z) -> Blender (x, -z, y)
 B = Matrix(((1.0, 0.0, 0.0, 0.0), (0.0, 0.0, -1.0, 0.0), (0.0, 1.0, 0.0, 0.0), (0.0, 0.0, 0.0, 1.0)))
 BI = B.inverted()

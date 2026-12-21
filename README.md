@@ -121,7 +121,7 @@ DCS World, DCS EDM, EDM importer, Blender DCS, DCS to Blender, import DCS models
 
 ## Credits
 
-Created by **mercooler666**. The add-on is an independent community tool and is not affiliated with or endorsed by Eagle Dynamics. DCS World and all related models are property of their respective owners.
+Created by **Aldo_Claude_Apache**. The add-on is an independent community tool and is not affiliated with or endorsed by Eagle Dynamics. DCS World and all related models are property of their respective owners.
 
 ## License
 
